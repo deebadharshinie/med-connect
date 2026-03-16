@@ -1,0 +1,30 @@
+{
+  "name": "medconnect-healthcare",
+  "version": "1.0.0",
+  "description": "MedConnect Healthcare Platform - A comprehensive healthcare management system",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "start": "npm run start:backend",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "dev": "npm run dev:backend & npm run dev:frontend",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "test": "cd backend && npm test"
+  },
+  "keywords": [
+    "healthcare",
+    "medical",
+    "telemedicine",
+    "appointment",
+    "health"
+  ],
+  "author": "MedConnect Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
